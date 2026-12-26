@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090914">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="RIFT">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>RIFT — Fortnite Companion</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="RIFT home"><span class="brand-mark">R</span><span>RIFT</span></a>
+      <span class="status"><i></i> SYSTEM READY</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">YOUR FORTNITE HUB</div>
+        <h1>DROP IN.<br><span>STAY READY.</span></h1>
+        <p class="sub">Your clean, mobile-friendly Fortnite companion.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="https://www.fortnite.com/" target="_blank" rel="noopener">VISIT FORTNITE <span>↗</span></a>
+          <button class="secondary-btn" id="installBtn" hidden>ADD TO HOME SCREEN</button>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="crosshair">+</div><div class="art-label">RIFT / 001</div></div>
+      </section>
+
+      <section class="quick-grid">
+        <a class="quick-card" href="https://www.fortnite.com/news" target="_blank" rel="noopener"><span class="card-icon">↗</span><small>THE LATEST</small><b>News & Updates</b><span class="card-foot">Official Fortnite news</span></a>
+        <a class="quick-card" href="https://status.epicgames.com/" target="_blank" rel="noopener"><span class="card-icon">◉</span><small>LIVE STATUS</small><b>Server Status</b><span class="card-foot">Check Epic services</span></a>
+      </section>
+
+      <section class="panel">
+        <div class="section-head"><div><div class="eyebrow">QUICK ACCESS</div><h2>Launch links</h2></div><span class="pill">MOBILE</span></div>
+        <a class="link-row" href="https://www.fortnite.com/" target="_blank" rel="noopener"><span class="link-symbol">F</span><span><b>Fortnite website</b><small>Official game site</small></span><span class="arrow">↗</span></a>
+        <a class="link-row" href="https://store.epicgames.com/" target="_blank" rel="noopener"><span class="link-symbol">E</span><span><b>Epic Games Store</b><small>Official Epic storefront</small></span><span class="arrow">↗</span></a>
+        <a class="link-row" href="https://www.epicgames.com/help/" target="_blank" rel="noopener"><span class="link-symbol">?</span><span><b>Epic Player Support</b><small>Help with your account</small></span><span class="arrow">↗</span></a>
+      </section>
+
+      <section class="panel settings">
+        <div class="section-head"><div><div class="eyebrow">PREFERENCES</div><h2>Settings</h2></div></div>
+        <label class="setting-row"><span><b>Haptic-style feedback</b><small>Visual tap feedback</small></span><input type="checkbox" id="feedbackToggle" checked><i class="switch"></i></label>
+        <label class="setting-row"><span><b>Reduce animations</b><small>Keep the interface subtle</small></span><input type="checkbox" id="motionToggle"><i class="switch"></i></label>
+        <div class="about">RIFT is an independent fan-made companion. Not affiliated with or endorsed by Epic Games. It does not modify Fortnite or launch the game directly.</div>
+      </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Main navigation"><a class="active" href="#top" data-tab="home"><span>⌂</span>Home</a><a href="#quick" data-tab="links"><span>↗</span>Links</a><a href="#settings" data-tab="settings"><span>⚙</span>Settings</a></nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
