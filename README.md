@@ -1,14 +1,15 @@
-# RIFT iPhone Launcher
+# RIFT: Island Prototype
 
-A mobile-first, installable web companion inspired by gaming launcher dashboards.
+A small, original, browser-based 3D island exploration prototype designed to run in mobile Safari and desktop browsers.
 
-## Use it on iPhone
-1. Publish this folder to a static host using HTTPS (GitHub Pages works).
-2. Open the published site in Safari on your iPhone.
-3. Tap **Share** → **Add to Home Screen**.
+## Run it
+Because `game.js` uses JavaScript modules, serve this folder from a static web host (GitHub Pages works) or a local development server. Open `index.html` through the hosted URL.
 
-## Run locally
-You can also open `index.html` in a browser for a quick preview. Service-worker/offline installation requires HTTPS or localhost.
+## Controls
+- Mobile: left joystick to move; drag on the right side of the screen to rotate the view; JUMP button to jump.
+- Desktop: WASD or arrow keys to move; hold Shift to move faster; drag the mouse to rotate the view; Space is not yet bound.
 
-## Important
-This is a web-based companion, not an iOS app that launches Fortnite directly. The Fortnite and Epic links open official websites. It does not modify game files, access accounts, or interact with anti-cheat. RIFT is an independent fan-made project and is not affiliated with Epic Games.
+## Notes
+- Uses Three.js from jsDelivr CDN, so an internet connection is required.
+- This is an early single-player prototype: explore the island and collect eight glowing RIFT crystals.
+- It is an original fan-made project and is not affiliated with or endorsed by Epic Games or Fortnite.
